@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Nome do Site</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#catalogo">Catálogo</a></li>
+    <li><a href="#">Contato</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section id="catalogo">
+    <h2>Catálogo de Livros</h2>
+    <div id="lista-livros"></div>
+  </section>
+
+  <aside id="carrinho">
+    <h2>Meu Carrinho</h2>
+
+    <ul id="itens-carrinho"></ul>
+
+    <div class="carrinho-footer">
+      <p>
+        Total: R$ <span id="valor-total">0,00</span>
+      </p>
+
+      <button onclick="esvaziarCarrinho()">
+        Esvaziar Carrinho
+      </button>
+    </div>
+  </aside>
+
+</main>
+
+<script src="script.js"></script>
+
+<footer>
+  <p>&copy; 2026 - Meu Site</p>
+</footer>
+
+</body>
+</html>
